@@ -1,0 +1,560 @@
+{
+ "versi": 1,
+ "profil": {
+  "nama": "Siti Lutfiyah",
+  "peran": {
+   "id": "Virtual assistant untuk administrasi, riset, dan konten",
+   "en": "Virtual assistant for admin, research and content"
+  },
+  "perkenalan": {
+   "id": "Saya Siti Lutfiyah. Saya membantu lembaga, peneliti, dan pemilik usaha mengurus data, dokumen, naskah, dan konten dari jarak jauh.",
+   "en": "I’m Siti Lutfiyah. I help organizations, researchers and business owners handle data, documents, manuscripts and content, fully remotely."
+  },
+  "foto": "",
+  "judulTentang": {
+   "id": "Terbiasa bekerja di balik layar",
+   "en": "Used to working behind the scenes"
+  },
+  "tentang": {
+   "id": "Pada 2023–2026 saya menjadi asisten riset dosen di UIN Sunan Kalijaga: menyiapkan materi kuliah, menyusun kerangka acuan dan laporan, mendesain flyer, dan menyunting naskah riset menjadi buku populer.\nSemasa kuliah, saya juga menyunting lebih dari 40 naskah skripsi teman-teman agar bahasanya lebih mudah dipahami.",
+   "en": "From 2023 to 2026 I was a research assistant to a lecturer at UIN Sunan Kalijaga: preparing course material, drafting terms of reference and reports, designing flyers, and editing a research manuscript into a book for general readers.\nAs a student, I also edited more than 40 classmates’ theses so they were easier to read."
+  },
+  "pendidikan": {
+   "id": "S1 Sosiologi Agama, UIN Sunan Kalijaga Yogyakarta, IPK 3,86",
+   "en": "Bachelor’s in Sociology of Religion, UIN Sunan Kalijaga Yogyakarta, GPA 3.86/4.00"
+  },
+  "bahasa": {
+   "id": "Indonesia dan Jawa (penutur asli), Inggris (menengah)",
+   "en": "Indonesian and Javanese (native), English (intermediate)"
+  },
+  "terbitan": {
+   "id": "“Sampai bila-bila” (FIB UGM, 2026) dan “Lorong Gelap Waria Muslim” (UIII Press, 2024)",
+   "en": "“Sampai bila-bila” (FIB UGM, 2026) and “Lorong Gelap Waria Muslim” (UIII Press, 2024)"
+  },
+  "alat": {
+   "id": "Google Workspace, Excel, Notion, ClickUp, Canva",
+   "en": "Google Workspace, Excel, Notion, ClickUp, Canva"
+  },
+  "cvId": "",
+  "cvEn": ""
+ },
+ "kontak": {
+  "wa": "6285158830727",
+  "email": "sitilutfiyah821@gmail.com",
+  "lokasi": {
+   "id": "Indonesia",
+   "en": "Indonesia"
+  },
+  "jam": {
+   "id": "",
+   "en": ""
+  },
+  "balasan": {
+   "id": "",
+   "en": ""
+  },
+  "kerjasama": {
+   "id": "Lepas, paruh waktu, atau tetap",
+   "en": "Freelance, part-time or full-time"
+  },
+  "linkedin": "https://www.linkedin.com/in/siti-lutfiyah-694634255",
+  "instagram": "https://www.instagram.com/nira_lei",
+  "blog": "https://niralei.wordpress.com"
+ },
+ "teks": {
+  "website": {
+   "id": "{jumlah} alat yang saya rancang sendiri dan saya bangun dengan bantuan AI (Claude).",
+   "en": "{jumlah} tools I designed myself and built with help from AI (Claude)."
+  },
+  "websitePanjang": {
+   "id": "{jumlah} alat untuk kebutuhan sehari-hari, dari peminjaman buku sampai tenggat pekerjaan. Saya menentukan kebutuhan, alur, dan tampilannya, lalu membangunnya dengan bantuan AI (Claude).",
+   "en": "{jumlah} tools for everyday needs, from lending books to keeping deadlines. I set the requirements, flow and look, then built them with help from AI (Claude)."
+  },
+  "websiteCatatan": {
+   "id": "Semua gambar memakai data tiruan.",
+   "en": "The apps are in Indonesian. All images use made-up data."
+  },
+  "websiteLain": {
+   "id": "Tenggat dari Niras, Clavis, dan Lei Stuff masuk otomatis ke One for All, jadi semua jadwal terlihat di satu tempat.",
+   "en": "Deadlines from Niras, Clavis and Lei Stuff flow into One for All, so every schedule shows in one place."
+  },
+  "contoh": {
+   "id": "Ilustrasi dengan data tiruan, supaya Anda tahu seperti apa bentuk hasil yang akan diterima.",
+   "en": "Illustrations with made-up data, so you can see the kind of result you would receive."
+  },
+  "desain": {
+   "id": "Carousel cerita untuk @nira_lei dan template jurnal guru. Klik gambar untuk memperbesar.",
+   "en": "Story carousels for @nira_lei and a teacher’s journal template. Click an image to enlarge it."
+  },
+  "video": {
+   "id": "Akun yang pernah saya buatkan videonya. Hasilnya bisa dilihat langsung di sana.",
+   "en": "Accounts I have made videos for. You can see the results there."
+  }
+ },
+ "layanan": [
+  {
+   "id": "l1",
+   "nama": {
+    "id": "Administrasi dan data",
+    "en": "Admin and data"
+   },
+   "isi": {
+    "id": "Input dan validasi data, rekap Excel, surat-menyurat, arsip digital, pembukuan, dan laporan pertanggungjawaban.",
+    "en": "Data entry and validation, Excel summaries, correspondence, digital filing, bookkeeping and accountability reports."
+   },
+   "alat": {
+    "id": "Excel, Google Workspace",
+    "en": ""
+   }
+  },
+  {
+   "id": "l2",
+   "nama": {
+    "id": "Koordinasi",
+    "en": "Coordination"
+   },
+   "isi": {
+    "id": "Menghimpun bahan dari banyak orang, menindaklanjuti tugas, dan menyiapkan acara atau diskusi.",
+    "en": "Gathering material from many people, following up on tasks, and preparing events or discussions."
+   },
+   "alat": {
+    "id": "Notion, ClickUp, Google Workspace",
+    "en": ""
+   }
+  },
+  {
+   "id": "l3",
+   "nama": {
+    "id": "Riset",
+    "en": "Research"
+   },
+   "isi": {
+    "id": "Penelusuran literatur, survei dan wawancara, pengumpulan data, sampai laporan yang siap dibaca.",
+    "en": "Literature searches, surveys and interviews, data collection, and reports that are ready to read."
+   },
+   "alat": {
+    "id": "SINTA, Google Scholar, Mendeley, Zotero, Qualtrics",
+    "en": ""
+   }
+  },
+  {
+   "id": "l4",
+   "nama": {
+    "id": "Penyuntingan dan penulisan",
+    "en": "Editing and writing"
+   },
+   "isi": {
+    "id": "Menyunting sesuai EYD V dan KBBI, mengubah tulisan penelitian menjadi bahasa buku, serta menulis artikel blog dan cerita.",
+    "en": "Editing in Indonesian to the national spelling standard, turning research into plain book language, and writing blog posts and stories."
+   },
+   "alat": {
+    "id": "Word dengan Track Changes, WordPress",
+    "en": "Word with Track Changes, WordPress"
+   }
+  },
+  {
+   "id": "l5",
+   "nama": {
+    "id": "Media sosial dan desain",
+    "en": "Social media and design"
+   },
+   "isi": {
+    "id": "Rencana konten, caption, carousel, flyer, presentasi, dan konten video.",
+    "en": "Content plans, captions, carousels, flyers, presentations and video content."
+   },
+   "alat": {
+    "id": "Canva",
+    "en": ""
+   }
+  },
+  {
+   "id": "l6",
+   "nama": {
+    "id": "Website dan aplikasi sederhana",
+    "en": "Simple websites and apps"
+   },
+   "isi": {
+    "id": "Situs, pelacak, dan alat kecil yang dirancang mengikuti alur kerja Anda.",
+    "en": "Sites, trackers and small tools designed around the way you work."
+   },
+   "alat": {
+    "id": "Claude, GitHub Pages, WordPress",
+    "en": ""
+   }
+  }
+ ],
+ "karya": [
+  {
+   "id": "k1",
+   "judul": {
+    "id": "Data dan dana sekolah yang lolos audit",
+    "en": "School data and funds that passed the audit"
+   },
+   "tempat": {
+    "id": "LPIT An Najiyah Tuban, 2024–2026",
+    "en": "LPIT An Najiyah school, Tuban, 2024–2026"
+   },
+   "isi": {
+    "id": "Saya mengelola data ==±200 siswa dan 8 guru== di Dapodik, serta menyusun anggaran, pembukuan, dan laporan dana bantuan ==±Rp50 juta per tahun==. Kesesuaian auditnya 100%.",
+    "en": "I managed records for ==around 200 students and 8 teachers== in the national school database, and prepared the budget, books and reports for a grant of ==about Rp50 million a year==. The audit found 100% compliance."
+   },
+   "gambar": "bawaan:tabel",
+   "tautan": "",
+   "teksTautan": {
+    "id": "",
+    "en": ""
+   },
+   "contoh": "c2"
+  },
+  {
+   "id": "k2",
+   "judul": {
+    "id": "Lima belas penulis, satu buku",
+    "en": "Fifteen authors, one book"
+   },
+   "tempat": {
+    "id": "Institute of Southeast Asian Islam, 2023–2024",
+    "en": ""
+   },
+   "isi": {
+    "id": "Untuk buku _Islam in Southeast Asia_, saya mengoordinasikan ==15 penulis dari Asia Tenggara==: menghimpun tulisan, mengelompokkannya sesuai tema, lalu menyuntingnya.",
+    "en": "For the book _Islam in Southeast Asia_, I coordinated ==15 authors from across the region==: collecting their chapters, grouping them by theme, then editing them."
+   },
+   "gambar": "bawaan:buku",
+   "tautan": "",
+   "teksTautan": {
+    "id": "",
+    "en": ""
+   },
+   "contoh": "c1"
+  },
+  {
+   "id": "k3",
+   "judul": {
+    "id": "Survei nasional, dikerjakan jarak jauh",
+    "en": "A national survey, done remotely"
+   },
+   "tempat": {
+    "id": "PPIM UIN Jakarta, Agustus–Oktober 2023",
+    "en": "PPIM UIN Jakarta, August–October 2023"
+   },
+   "isi": {
+    "id": "Sebagai enumerator survei pesantren ramah anak, saya mendampingi ==lebih dari 10 responden== dan mengirim laporan setiap hari.",
+    "en": "As an enumerator for a survey on child-friendly Islamic boarding schools, I guided ==more than 10 respondents== and sent a report every day."
+   },
+   "gambar": "bawaan:survei",
+   "tautan": "",
+   "teksTautan": {
+    "id": "",
+    "en": ""
+   },
+   "contoh": ""
+  },
+  {
+   "id": "k4",
+   "judul": {
+    "id": "Dua website untuk kerja harian guru",
+    "en": "Two websites for teachers’ daily work"
+   },
+   "tempat": {
+    "id": "LPIT An Najiyah Tuban",
+    "en": "LPIT An Najiyah school, Tuban"
+   },
+   "isi": {
+    "id": "Saya membuat website perpustakaan sekolah dan website pencatat barang habis pakai. Yang kedua ==dipakai semua guru==.",
+    "en": "I built a school library website and a website for tracking consumable supplies. The second is ==used by every teacher==."
+   },
+   "gambar": "bawaan:web",
+   "tautan": "",
+   "teksTautan": {
+    "id": "",
+    "en": ""
+   },
+   "contoh": ""
+  }
+ ],
+ "website": [
+  {
+   "id": "w1",
+   "nama": "Nira’s Library",
+   "jenis": {
+    "id": "Website perpustakaan pribadi",
+    "en": "Personal library website"
+   },
+   "ringkas": {
+    "id": "Peminjaman buku untuk perpustakaan pribadi",
+    "en": "Book lending for a personal library"
+   },
+   "isi": {
+    "id": "Pembaca mencari buku di rak, mengajukan pinjaman, dan ikut antrean. Admin menyetujui anggota, mencatat serah-terima, dan mengingatkan yang terlambat lewat WhatsApp.",
+    "en": "Readers browse the shelves, request a loan and join the queue. The admin approves members, records handovers and reminds late borrowers by WhatsApp."
+   },
+   "poin": {
+    "id": "26 layar untuk laptop dan ponsel\nKatalog disusun menurut kelas perpustakaan, 000 sampai 900\nRangkuman bacaan tahunan untuk tiap anggota",
+    "en": "26 screens for laptop and phone\nCatalog arranged by library class, 000 to 900\nA yearly reading recap for each member"
+   },
+   "gambar": "gambar/perpustakaan-katalog.jpg",
+   "gambar2": "gambar/perpustakaan-admin.jpg",
+   "bentuk": "laptop",
+   "tautan": "",
+   "status": {
+    "id": "Prototipe. Demo tersedia jika diminta.",
+    "en": "Prototype. Demo available on request."
+   },
+   "utama": true,
+   "beranda": true
+  },
+  {
+   "id": "w2",
+   "nama": "Niras",
+   "jenis": {
+    "id": "Pelacak pekerjaan lepas",
+    "en": "Freelance work tracker"
+   },
+   "ringkas": {
+    "id": "Pelacak tenggat dan pembayaran pekerjaan lepas",
+    "en": "Tracks freelance deadlines and payments"
+   },
+   "isi": {
+    "id": "Mencatat tenggat, jam kerja, pembayaran, dan revisi tiap klien, sekaligus membuat penawaran dan invoice.",
+    "en": "Records deadlines, hours, payments and revisions for each client, and creates quotes and invoices."
+   },
+   "poin": {
+    "id": "",
+    "en": ""
+   },
+   "gambar": "gambar/niras.jpg",
+   "gambar2": "",
+   "bentuk": "laptop",
+   "tautan": "https://sitilutfiyah821.github.io/niras/",
+   "status": {
+    "id": "",
+    "en": ""
+   },
+   "utama": false,
+   "beranda": true
+  },
+  {
+   "id": "w3",
+   "nama": "Clavis",
+   "jenis": {
+    "id": "Meja riset",
+    "en": "Research desk"
+   },
+   "ringkas": {
+    "id": "Meja riset, dari ide sampai draft",
+    "en": "A research desk, from idea to draft"
+   },
+   "isi": {
+    "id": "Mengantar ide penelitian menjadi draft: pustaka, sitasi, tenggat, sampai ekspor ke Word.",
+    "en": "Takes a research idea to a draft: references, citations, deadlines and export to Word."
+   },
+   "poin": {
+    "id": "",
+    "en": ""
+   },
+   "gambar": "gambar/clavis.jpg",
+   "gambar2": "",
+   "bentuk": "laptop",
+   "tautan": "https://sitilutfiyah821.github.io/clavis/",
+   "status": {
+    "id": "",
+    "en": ""
+   },
+   "utama": false,
+   "beranda": true
+  },
+  {
+   "id": "w4",
+   "nama": "One for All",
+   "jenis": {
+    "id": "Pengingat jadwal",
+    "en": "Schedule reminder"
+   },
+   "ringkas": {
+    "id": "",
+    "en": ""
+   },
+   "isi": {
+    "id": "Cukup ketik “besok jam 3 kirim draft”. Aplikasi menebak sendiri tanggal, jam, dan proyeknya.",
+    "en": "Type “tomorrow at 3 send draft” in Indonesian and it works out the date, time and project."
+   },
+   "poin": {
+    "id": "",
+    "en": ""
+   },
+   "gambar": "gambar/one-for-all-1.jpg",
+   "gambar2": "gambar/one-for-all-2.jpg",
+   "bentuk": "ponsel",
+   "tautan": "https://sitilutfiyah821.github.io/one-for-all/",
+   "status": {
+    "id": "",
+    "en": ""
+   },
+   "utama": false,
+   "beranda": false
+  },
+  {
+   "id": "w5",
+   "nama": "Gabung PDF",
+   "jenis": {
+    "id": "Penyatu berkas",
+    "en": "File joiner"
+   },
+   "ringkas": {
+    "id": "",
+    "en": ""
+   },
+   "isi": {
+    "id": "Menggabungkan PDF dan foto, mengatur urutan, dan memutar halaman. Berkas tetap di perangkat pengguna.",
+    "en": "Merges PDFs and photos, reorders them and rotates pages. Files stay on the user’s device."
+   },
+   "poin": {
+    "id": "",
+    "en": ""
+   },
+   "gambar": "gambar/gabung-pdf.jpg",
+   "gambar2": "",
+   "bentuk": "laptop",
+   "tautan": "",
+   "status": {
+    "id": "Demo tersedia jika diminta",
+    "en": "Demo available on request"
+   },
+   "utama": false,
+   "beranda": false
+  },
+  {
+   "id": "w6",
+   "nama": "Lei Stuff",
+   "jenis": {
+    "id": "Meja tulis",
+    "en": "Writing desk"
+   },
+   "ringkas": {
+    "id": "",
+    "en": ""
+   },
+   "isi": {
+    "id": "Menyimpan novel, cerpen, dan puisi, menghitung target kata harian, dan mengingatkan tenggat lomba.",
+    "en": "Keeps novels, short stories and poems, counts daily words, and reminds of competition deadlines."
+   },
+   "poin": {
+    "id": "",
+    "en": ""
+   },
+   "gambar": "gambar/lei-stuff.jpg",
+   "gambar2": "",
+   "bentuk": "laptop",
+   "tautan": "https://sitilutfiyah821.github.io/lei-stuff/",
+   "status": {
+    "id": "",
+    "en": ""
+   },
+   "utama": false,
+   "beranda": false
+  },
+  {
+   "id": "w7",
+   "nama": "Reset 66",
+   "jenis": {
+    "id": "Pembentuk kebiasaan",
+    "en": "Habit builder"
+   },
+   "ringkas": {
+    "id": "",
+    "en": ""
+   },
+   "isi": {
+    "id": "Membangun kebiasaan selama 66 hari lewat permainan meracik jamu bersama tokoh bernama Sekar.",
+    "en": "Builds habits over 66 days through a game about brewing herbal medicine with a character named Sekar."
+   },
+   "poin": {
+    "id": "",
+    "en": ""
+   },
+   "gambar": "gambar/reset-66-1.jpg",
+   "gambar2": "gambar/reset-66-2.jpg",
+   "bentuk": "ponsel",
+   "tautan": "https://sitilutfiyah821.github.io/reset-66/",
+   "status": {
+    "id": "",
+    "en": ""
+   },
+   "utama": false,
+   "beranda": false
+  }
+ ],
+ "contoh": [
+  {
+   "id": "c1",
+   "jenis": "sunting",
+   "judul": {
+    "id": "Suntingan naskah",
+    "en": "Manuscript edit"
+   },
+   "gambar": "",
+   "catatan": {
+    "id": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "c2",
+   "jenis": "rekap",
+   "judul": {
+    "id": "Rekap anggaran",
+    "en": "Budget summary"
+   },
+   "gambar": "",
+   "catatan": {
+    "id": "",
+    "en": ""
+   }
+  },
+  {
+   "id": "c3",
+   "jenis": "jadwal",
+   "judul": {
+    "id": "Jadwal dan balasan",
+    "en": "Schedule and reply"
+   },
+   "gambar": "",
+   "catatan": {
+    "id": "",
+    "en": ""
+   }
+  }
+ ],
+ "desain": [
+  {
+   "id": "d1",
+   "judul": {
+    "id": "Sampul carousel cerita “Kedaluwarsa”",
+    "en": "Story carousel cover, “Kedaluwarsa”"
+   },
+   "gambar": "gambar/carousel-kedaluwarsa.jpg",
+   "tautan": ""
+  },
+  {
+   "id": "d2",
+   "judul": {
+    "id": "Sampul carousel puisi “Pukul Dua Puluh Lima”",
+    "en": "Poetry carousel cover, “Pukul Dua Puluh Lima”"
+   },
+   "gambar": "gambar/carousel-pukul-25.jpg",
+   "tautan": ""
+  },
+  {
+   "id": "d3",
+   "judul": {
+    "id": "Template jurnal guru",
+    "en": "Teacher’s journal template"
+   },
+   "gambar": "gambar/template-jurnal-guru.jpg",
+   "tautan": ""
+  }
+ ],
+ "video": [],
+ "testimoni": []
+}
