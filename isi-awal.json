@@ -40,6 +40,7 @@
  },
  "kontak": {
   "wa": "6285158830727",
+  "tanda": "beresin",
   "email": "sitilutfiyah821@gmail.com",
   "lokasi": {
    "id": "Indonesia",
@@ -494,9 +495,25 @@
     "en": "Manuscript edit"
    },
    "gambar": "",
-   "catatan": {
-    "id": "",
+   "kiri": {
+    "id": "Dengan tanda suntingan",
+    "en": "With tracked changes (Indonesian text)"
+   },
+   "teks": {
+    "id": "[-Dalam konteks daripada penelitian ini, dapat dilihat-] [+Penelitian ini menunjukkan+] bahwa media sosial [-adalah merupakan salah satu faktor yang mana mempengaruhi terhadap-] [+ikut memengaruhi+] cara berpakaian santri [-dikarenakan para santri-] [+karena mereka+] sering melihat [-konten-konten yang ada-] [+konten di sana+].",
     "en": ""
+   },
+   "kanan": {
+    "id": "Hasil bersih",
+    "en": "Clean version"
+   },
+   "bersih": {
+    "id": "Penelitian ini menunjukkan bahwa media sosial ikut memengaruhi cara berpakaian santri karena mereka sering melihat konten di sana.",
+    "en": ""
+   },
+   "catatan": {
+    "id": "Dari 30 kata menjadi 18 kata. Ejaan mengikuti KBBI, dan maknanya tetap.",
+    "en": "Cut from 30 words to 18. The spelling is corrected and the meaning stays the same."
    }
   },
   {
@@ -507,9 +524,29 @@
     "en": "Budget summary"
    },
    "gambar": "",
+   "kiri": {
+    "id": "Anggaran seminar sehari",
+    "en": "One-day seminar budget"
+   },
+   "ket": {
+    "id": "Dalam ribuan rupiah",
+    "en": "In thousands of rupiah"
+   },
+   "kolom": {
+    "id": "Pos | Rencana | Terpakai | Sisa",
+    "en": "Item | Planned | Spent | Left"
+   },
+   "baris": {
+    "id": "Konsumsi | 2500 | 2350\nNarasumber | 3000 | 3000\nCetak materi | 800 | 920\nDokumentasi | 700 | 700\nPerlengkapan | 1000 | 640",
+    "en": "Catering | 2500 | 2350\nSpeakers | 3000 | 3000\nPrinting | 800 | 920\nPhotography | 700 | 700\nSupplies | 1000 | 640"
+   },
+   "kanan": {
+    "id": "Catatan untuk klien",
+    "en": "Note to the client"
+   },
    "catatan": {
-    "id": "",
-    "en": ""
+    "id": "Biaya cetak melebihi rencana Rp120.000. Kelebihannya tertutup oleh sisa perlengkapan, jadi anggaran masih tersisa Rp390.000.\nYang perlu Anda putuskan: sisa dana dikembalikan, atau dipakai untuk cetak laporan akhir?",
+    "en": "Printing went Rp120,000 over plan. Leftover supplies money covers it, so Rp390,000 of the budget remains.\nYour decision: return the remainder, or use it to print the final report?"
    }
   },
   {
@@ -520,12 +557,300 @@
     "en": "Schedule and reply"
    },
    "gambar": "",
+   "kiri": {
+    "id": "Jadwal pekan depan, Ibu Rina",
+    "en": "Next week’s schedule, Ms. Rina"
+   },
+   "baris": {
+    "id": "Senin | 09.00 Rapat tim\nSelasa | 10.00 Kosong, bisa ditawarkan | tandai\nRabu | 13.00 Rekaman podcast\nKamis | 14.00 Kosong, bisa ditawarkan | tandai\nJumat | Tenggat laporan bulanan",
+    "en": "Monday | 09:00 Team meeting\nTuesday | 10:00 Free, can be offered | mark\nWednesday | 13:00 Podcast recording\nThursday | 14:00 Free, can be offered | mark\nFriday | Monthly report due"
+   },
+   "kanan": {
+    "id": "Balasan untuk permintaan bertemu",
+    "en": "Reply to a meeting request"
+   },
    "catatan": {
-    "id": "",
-    "en": ""
+    "id": "Selamat pagi, Pak Dimas. Terima kasih sudah menghubungi Ibu Rina.\nPekan depan beliau bisa bertemu daring pada Selasa pukul 10.00 atau Kamis pukul 14.00 WIB, sekitar 30 menit. Mana yang lebih cocok untuk Bapak?\nSetelah Bapak memilih, saya kirimkan undangan dan tautannya.",
+    "en": "Good morning, Mr. Dimas. Thank you for contacting Ms. Rina.\nShe can meet online next week on Tuesday at 10:00 or Thursday at 14:00 (UTC+7), for about 30 minutes. Which suits you better?\nOnce you choose, I’ll send the invitation and link."
    }
   }
  ],
+ "langkah": [
+  {
+   "id": "s1",
+   "judul": {
+    "id": "Ceritakan kebutuhan",
+    "en": "Tell me what you need"
+   },
+   "isi": {
+    "id": "Lewat WhatsApp, email, atau formulir di bawah.",
+    "en": "By WhatsApp, email or the form below."
+   }
+  },
+  {
+   "id": "s2",
+   "judul": {
+    "id": "Sepakati tugasnya",
+    "en": "Agree on the work"
+   },
+   "isi": {
+    "id": "Kita tentukan daftar tugas, tenggat, dan biaya sejak awal.",
+    "en": "We settle the task list, deadline and fee up front."
+   }
+  },
+  {
+   "id": "s3",
+   "judul": {
+    "id": "Coba satu tugas",
+    "en": "Try one task"
+   },
+   "isi": {
+    "id": "Mulai dari satu tugas kecil supaya Anda bisa menilai hasilnya.",
+    "en": "Start with one small task so you can judge the result."
+   }
+  },
+  {
+   "id": "s4",
+   "judul": {
+    "id": "Lanjut rutin",
+    "en": "Keep going"
+   },
+   "isi": {
+    "id": "Kalau cocok, kita lanjutkan per proyek atau per bulan.",
+    "en": "If it’s a good fit, we continue by project or by month."
+   }
+  }
+ ],
+ "kata": {
+  "mLayanan": {
+   "id": "Layanan",
+   "en": "Services"
+  },
+  "mKarya": {
+   "id": "Karya",
+   "en": "Work"
+  },
+  "mMulai": {
+   "id": "Cara mulai",
+   "en": "How to start"
+  },
+  "mKontak": {
+   "id": "Kontak",
+   "en": "Contact"
+  },
+  "mBeranda": {
+   "id": "Beranda",
+   "en": "Home"
+  },
+  "judulTab": {
+   "id": "Siti Lutfiyah, virtual assistant",
+   "en": "Siti Lutfiyah, virtual assistant"
+  },
+  "j1": {
+   "id": "Kirim yang",
+   "en": "Send it"
+  },
+  "acak": {
+   "id": "berantakan,",
+   "en": "messy,"
+  },
+  "j2": {
+   "id": "terima yang",
+   "en": "get it back"
+  },
+  "rapi": {
+   "id": "rapi.",
+   "en": "neat."
+  },
+  "coret": {
+   "id": "sudah dicek!",
+   "en": "all checked!"
+  },
+  "minta": {
+   "id": "Minta bantuan",
+   "en": "Ask for help"
+  },
+  "lihatKarya": {
+   "id": "Lihat karya",
+   "en": "See my work"
+  },
+  "hLayanan": {
+   "id": "Yang bisa saya kerjakan",
+   "en": "What I can do"
+  },
+  "hKarya": {
+   "id": "Pekerjaan yang sudah selesai",
+   "en": "Finished work"
+  },
+  "lihatContoh": {
+   "id": "Lihat contoh hasilnya",
+   "en": "See a sample result"
+  },
+  "bukaTautan": {
+   "id": "Buka tautan",
+   "en": "Open link"
+  },
+  "hWeb": {
+   "id": "Website dan aplikasi",
+   "en": "Websites and apps"
+  },
+  "semuaWeb": {
+   "id": "Lihat semua website",
+   "en": "See all websites"
+  },
+  "webH1": {
+   "id": "Website dan aplikasi yang saya buat",
+   "en": "Websites and apps I have made"
+  },
+  "webLain": {
+   "id": "Alat kerja harian",
+   "en": "Everyday work tools"
+  },
+  "bukaApp": {
+   "id": "Buka aplikasi",
+   "en": "Open the app"
+  },
+  "webAjak": {
+   "id": "Butuh alat kecil untuk pekerjaan Anda?",
+   "en": "Need a small tool for your work?"
+  },
+  "webAjakP": {
+   "id": "Ceritakan apa yang sekarang masih dikerjakan manual. Saya bantu merancang alat yang pas.",
+   "en": "Tell me what you still do by hand. I’ll help design a tool that fits."
+  },
+  "tanyaWa": {
+   "id": "Tanya lewat WhatsApp",
+   "en": "Ask on WhatsApp"
+  },
+  "kirimEm": {
+   "id": "Kirim email",
+   "en": "Send an email"
+  },
+  "hContoh": {
+   "id": "Contoh hasil kerja",
+   "en": "Sample work"
+  },
+  "hDesain": {
+   "id": "Desain Canva",
+   "en": "Canva design"
+  },
+  "lihatDesain": {
+   "id": "Buka karya",
+   "en": "Open the design"
+  },
+  "sebelum": {
+   "id": "Sebelumnya",
+   "en": "Previous"
+  },
+  "berikut": {
+   "id": "Berikutnya",
+   "en": "Next"
+  },
+  "tutup": {
+   "id": "Tutup",
+   "en": "Close"
+  },
+  "hVideo": {
+   "id": "Konten video",
+   "en": "Video content"
+  },
+  "bukaAkun": {
+   "id": "Buka akun",
+   "en": "Open account"
+  },
+  "hTesti": {
+   "id": "Kata mereka yang pernah bekerja dengan saya",
+   "en": "From people I have worked with"
+  },
+  "hMulai": {
+   "id": "Cara mulai bekerja sama",
+   "en": "How to start"
+  },
+  "jam": {
+   "id": "Jam kerja",
+   "en": "Working hours"
+  },
+  "balas": {
+   "id": "Balasan pesan",
+   "en": "Replies"
+  },
+  "kerja": {
+   "id": "Bentuk kerja sama",
+   "en": "Ways to work together"
+  },
+  "didik": {
+   "id": "Pendidikan",
+   "en": "Education"
+  },
+  "bahasa": {
+   "id": "Bahasa",
+   "en": "Languages"
+  },
+  "terbit": {
+   "id": "Tulisan terbit",
+   "en": "Published writing"
+  },
+  "alat": {
+   "id": "Alat sehari-hari",
+   "en": "Everyday tools"
+  },
+  "cv": {
+   "id": "Unduh CV (PDF)",
+   "en": "Download CV (PDF)"
+  },
+  "ajak": {
+   "id": "Ada yang perlu dirapikan?",
+   "en": "Need something tidied up?"
+  },
+  "ajakP": {
+   "id": "Isi formulir singkat ini. Pesannya langsung tersusun di WhatsApp atau email Anda, tinggal dikirim.",
+   "en": "Fill in this short form. It opens in WhatsApp or your email as a finished message, ready to send."
+  },
+  "atau": {
+   "id": "Atau tulis ke",
+   "en": "Or write to"
+  },
+  "fNama": {
+   "id": "Nama",
+   "en": "Name"
+  },
+  "fButuh": {
+   "id": "Yang dibutuhkan",
+   "en": "What you need"
+  },
+  "lain": {
+   "id": "Lainnya",
+   "en": "Something else"
+  },
+  "fCerita": {
+   "id": "Ceritakan tugas dan tenggatnya",
+   "en": "Describe the task and deadline"
+  },
+  "fWa": {
+   "id": "Kirim lewat WhatsApp",
+   "en": "Send by WhatsApp"
+  },
+  "fEm": {
+   "id": "Kirim lewat email",
+   "en": "Send by email"
+  },
+  "chatWa": {
+   "id": "Chat WA",
+   "en": "Chat WA"
+  },
+  "sapa": {
+   "id": "Halo Siti Lutfiyah, saya melihat portofolio Anda dan ingin bertanya.",
+   "en": "Hello Siti Lutfiyah, I saw your portfolio and have a question."
+  },
+  "pesan": {
+   "id": "Halo Siti Lutfiyah, saya {nama}.\nSaya butuh bantuan untuk: {kebutuhan}.\n\n{cerita}",
+   "en": "Hello Siti Lutfiyah, I am {nama}.\nI need help with: {kebutuhan}.\n\n{cerita}"
+  },
+  "perihal": {
+   "id": "Permintaan bantuan: {kebutuhan}",
+   "en": "Help request: {kebutuhan}"
+  }
+ },
  "desain": [
   {
    "id": "d1",

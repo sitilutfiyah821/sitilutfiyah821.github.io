@@ -4,7 +4,7 @@ Website portofolio: https://sitilutfiyah821.github.io/
 
 ## Mengubah isi website
 
-Buka https://sitilutfiyah821.github.io/kelola/ lalu masuk dengan akun Google Nira. Di sana bisa menambah, mengubah, mengurutkan, menyembunyikan, dan menghapus pekerjaan, website, desain, akun video, testimoni, layanan, profil, dan kontak. Perubahan baru terlihat pengunjung setelah menekan **Tayangkan**.
+Buka https://sitilutfiyah821.github.io/kelola/ lalu masuk dengan akun Google Nira. Di sana bisa menambah, mengubah, mengurutkan, menyembunyikan, dan menghapus karya di setiap bagian, serta mengubah semua judul, kalimat, tombol, dan pesan. Tanda asal pesan WhatsApp (bawaan: `beresin`) ada di **Kontak dan pesan**. Perubahan baru terlihat pengunjung setelah menekan **Tayangkan**.
 
 Pengunjung hanya bisa melihat. Isi disimpan di Firebase, dan aturan databasenya hanya menerima perubahan dari akun Nira.
 

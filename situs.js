@@ -1,6 +1,6 @@
 // Halaman publik: ambil isi terbaru, tampilkan, dan jalankan tombol-tombolnya.
-import { beranda, halamanWebsite, susunPesan } from './tampil.js';
-import { ambilTayang, ambilGambar } from './baca.js';
+import { beranda, halamanWebsite, susunPesan, lengkapi, judulTab } from './tampil.js?v=4c770957';
+import { ambilTayang, ambilGambar } from './baca.js?v=4c770957';
 
 const wadah = document.getElementById('situs');
 const { lang, halaman, akar } = wadah.dataset;
@@ -18,20 +18,21 @@ function gambarAwan() {
 function gambarUlang(baru) {
   isi = baru;
   wadah.innerHTML = (halaman === 'website' ? halamanWebsite : beranda)(isi, lang, akar, pratinjau ? '?pratinjau' : '');
+  document.title = judulTab(isi, lang, halaman);
   gambarAwan();
 }
 
-const awalSiap = fetch(new URL('isi-awal.json', import.meta.url)).then((r) => r.json());
+const awalSiap = fetch(new URL('isi-awal.json?v=4c770957', import.meta.url)).then((r) => r.json());
 
 async function mulai() {
   if (pratinjau) {
-    try { gambarUlang(JSON.parse(localStorage.getItem('porto-pratinjau'))); } catch { gambarUlang(await awalSiap); }
+    try { gambarUlang(lengkapi(JSON.parse(localStorage.getItem('porto-pratinjau')), await awalSiap)); } catch { gambarUlang(await awalSiap); }
     return;
   }
   const tenggat = setTimeout(() => document.documentElement.classList.remove('menunggu'), 3000);
   const hasil = await ambilTayang();
   clearTimeout(tenggat);
-  if (hasil) gambarUlang(hasil); else isi = await awalSiap;
+  if (hasil) gambarUlang(lengkapi(hasil, await awalSiap)); else isi = await awalSiap;
 }
 mulai().catch(() => {}).finally(() => {
   document.documentElement.classList.remove('menunggu');
@@ -82,7 +83,6 @@ document.addEventListener('input', (e) => {
   const f = e.target.closest?.('[data-formulir]');
   if (!f || !isi) return;
   const p = susunPesan(isi, lang, { nama: f.nama.value, butuh: f.butuh.value, cerita: f.cerita.value });
-  f.querySelector('[data-kirim=wa]').href = p.wa;
-  f.querySelector('[data-kirim=email]').href = p.email;
+  for (const a of f.querySelectorAll('[data-kirim]')) a.href = p[a.dataset.kirim];
 });
-document.addEventListener('submit', (e) => { if (e.target.matches('[data-formulir]')) { e.preventDefault(); e.target.querySelector('[data-kirim=wa]').click(); } });
+document.addEventListener('submit', (e) => { if (e.target.matches('[data-formulir]')) { e.preventDefault(); e.target.querySelector('[data-kirim]')?.click(); } });

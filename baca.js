@@ -1,5 +1,5 @@
 // Membaca isi yang sudah tayang. Pengunjung hanya memakai berkas ini: membaca saja, tidak bisa menulis.
-import { firebaseConfig } from './firebase-config.js';
+import { firebaseConfig } from './firebase-config.js?v=4c770957';
 
 const DASAR = `https://firestore.googleapis.com/v1/projects/${firebaseConfig.projectId}/databases/(default)/documents/portofolio/`;
 

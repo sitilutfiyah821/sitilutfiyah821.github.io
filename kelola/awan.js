@@ -1,5 +1,5 @@
 // Penyimpanan untuk halaman kelola: login Google dan Firestore.
-import { firebaseConfig, emailAdmin } from '../firebase-config.js';
+import { firebaseConfig, emailAdmin } from '../firebase-config.js?v=4c770957';
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/13.2.0/firebase-app.js';
 import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut } from 'https://www.gstatic.com/firebasejs/13.2.0/firebase-auth.js';
 import { getFirestore, doc, getDoc, setDoc, writeBatch } from 'https://www.gstatic.com/firebasejs/13.2.0/firebase-firestore.js';
